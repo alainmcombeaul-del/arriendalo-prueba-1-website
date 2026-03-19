@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>contacto — arriendalo.com</title>
+  <meta name="description" content="Agenda una reunión o cotiza equipos para tu empresa. Equipo arriendalo.com disponible para ayudarte." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-left">
+      <a href="index.html" class="logo">
+        <svg class="logo-mark" viewBox="0 0 36 36" fill="none"><defs><linearGradient id="lg1" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#001a40"/><stop offset="100%" stop-color="#0099ff"/></linearGradient></defs><circle cx="18" cy="18" r="18" fill="url(#lg1)"/><text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="16" fill="white">ar.</text></svg>
+        <span class="logo-text">arriendalo.com</span>
+      </a>
+      <nav class="nav" id="main-nav">
+        <a href="el-servicio.html">el servicio</a>
+        <a href="index.html">dispositivos</a>
+        <a href="campana-9900.html">campaña 9.900</a>
+        <a href="contacto.html" class="active">contacto</a>
+      </nav>
+    </div>
+    <div class="topbar-right">
+      <a href="contacto.html" class="topbar-login">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+        iniciar sesión
+      </a>
+      <div class="lang-select">ES <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></div>
+      <a href="contacto.html" class="btn btn-outline">agendar reunión</a>
+      <a href="contacto.html" class="btn btn-primary">comenzar</a>
+      <button class="menu-toggle" id="menu-toggle"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- Info left -->
+      <div class="contact-info">
+        <p style="font-size:13px;font-weight:700;color:#0099ff;text-transform:uppercase;letter-spacing:1px;margin-bottom:16px;">hablemos</p>
+        <h1>¿listo para arrendar<br/>para tu empresa?</h1>
+        <p>agenda una reunión gratuita con nuestro equipo. te ayudamos a elegir los equipos correctos y te cotizamos en minutos.</p>
+
+        <div class="contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>hola@arriendalo.com</span>
+        </div>
+        <div class="contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>cota, cundinamarca, colombia</span>
+        </div>
+        <div class="contact-item" style="border-bottom:none;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>lunes a viernes · 8am – 6pm (col)</span>
+        </div>
+
+        <div style="margin-top:32px;padding:24px;background:var(--cyan-light);border-radius:16px;border:1.5px solid #b3d9ff;">
+          <div style="font-size:13px;font-weight:700;color:#0055aa;margin-bottom:8px;">entrega en bogotá en &lt;48h</div>
+          <div style="font-size:13px;color:#334155;line-height:1.6;">firma digital + cobro automático mensual vía wompi. sin papeles. sin complicaciones.</div>
+        </div>
+      </div>
+
+      <!-- Form right -->
+      <div>
+        <form class="contact-form" id="contact-form" onsubmit="submitForm(event)">
+          <div style="font-size:18px;font-weight:800;color:var(--navy);margin-bottom:4px;">agenda tu reunión</div>
+          <div style="font-size:13px;color:var(--gray-500);margin-bottom:8px;">cuéntanos sobre tu empresa y te contactamos en menos de 24h.</div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">nombre completo *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Juan Pérez" required />
+            </div>
+            <div class="form-group">
+              <label for="cargo">cargo</label>
+              <input type="text" id="cargo" name="cargo" placeholder="Director de TI" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="empresa">empresa *</label>
+            <input type="text" id="empresa" name="empresa" placeholder="Mi Empresa S.A.S" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">correo corporativo *</label>
+              <input type="email" id="email" name="email" placeholder="juan@miempresa.com" required />
+            </div>
+            <div class="form-group">
+              <label for="telefono">teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="+57 300 000 0000" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cantidad">cantidad de equipos</label>
+              <select id="cantidad" name="cantidad">
+                <option value="">selecciona</option>
+                <option>1 – 5 equipos</option>
+                <option>6 – 20 equipos</option>
+                <option>21 – 50 equipos</option>
+                <option>más de 50 equipos</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="tipo">tipo de dispositivo</label>
+              <select id="tipo" name="tipo">
+                <option value="">selecciona</option>
+                <option>laptops</option>
+                <option>pcs / aio</option>
+                <option>ambos</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="mensaje">mensaje (opcional)</label>
+            <textarea id="mensaje" name="mensaje" placeholder="cuéntanos qué necesitas..."></textarea>
+          </div>
+
+          <div style="font-size:11px;color:var(--gray-500);line-height:1.6;">
+            al enviar este formulario aceptas nuestra <a href="#" style="color:var(--cyan-dark);">política de privacidad</a> y el tratamiento de tus datos conforme a la ley 1581/2012.
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-full">enviar solicitud →</button>
+
+          <div id="form-success" style="display:none;text-align:center;padding:16px;background:#f0fff4;border:1.5px solid #a8e6c0;border-radius:12px;font-size:14px;color:#006622;font-weight:600;">
+            ✓ ¡mensaje enviado! te contactamos en menos de 24h.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo"><svg width="32" height="32" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="18" fill="white" fill-opacity=".15"/><text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="14" fill="white">ar.</text></svg> arriendalo.com</div>
+        <div class="footer-tagline">fácil, rápido y seguro.</div>
+        <a href="mailto:hola@arriendalo.com" style="font-size:13px;color:#0099ff;font-weight:600;">hola@arriendalo.com</a>
+      </div>
+      <div class="footer-col"><h4>plataforma</h4><ul><li><a href="el-servicio.html">el servicio</a></li><li><a href="index.html">dispositivos</a></li><li><a href="campana-9900.html">campaña 9.900</a></li><li><a href="contacto.html">contacto</a></li></ul></div>
+      <div class="footer-col"><h4>dispositivos</h4><ul><li><a href="index.html">laptops</a></li><li><a href="index.html">pcs &amp; aio</a></li><li><a href="index.html">gama alta</a></li><li><a href="index.html">gama media</a></li><li><a href="index.html">gama baja</a></li></ul></div>
+      <div class="footer-col"><h4>empresa</h4><ul><li><a href="contacto.html">contacto</a></li><li><a href="#">términos</a></li><li><a href="#">privacidad</a></li><li><a href="#">habeas data</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 arriendalo.com — nueva era soluciones s.a.s · cota, cundinamarca</span></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+function submitForm(e) {
+  e.preventDefault();
+  document.getElementById('contact-form').querySelectorAll('input,textarea,select,button[type=submit]').forEach(el => el.disabled = true);
+  setTimeout(() => {
+    document.getElementById('form-success').style.display = 'block';
+  }, 600);
+}
+</script>
+</body>
+</html>

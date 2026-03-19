@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>arriendalo.com — arrienda equipos para tu empresa</title>
+  <meta name="description" content="Plataforma B2B de arrendamiento de laptops, PCs y AIO para empresas en Colombia. Fácil, rápido y seguro." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<header class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-left">
+      <a href="index.html" class="logo" aria-label="arriendalo.com">
+        <svg class="logo-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="lg1" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#001a40"/>
+              <stop offset="100%" stop-color="#0099ff"/>
+            </linearGradient>
+          </defs>
+          <circle cx="18" cy="18" r="18" fill="url(#lg1)"/>
+          <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="16" fill="white">ar.</text>
+        </svg>
+        <span class="logo-text">arriendalo.com</span>
+      </a>
+      <nav class="nav" id="main-nav">
+        <a href="el-servicio.html">el servicio</a>
+        <a href="index.html" class="active">dispositivos</a>
+        <a href="campana-9900.html">campaña 9.900</a>
+        <a href="contacto.html">contacto</a>
+      </nav>
+    </div>
+    <div class="topbar-right">
+      <a href="contacto.html" class="topbar-login">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+        iniciar sesión
+      </a>
+      <div class="lang-select">
+        ES
+        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+      <a href="contacto.html" class="btn btn-outline">agendar reunión</a>
+      <a href="contacto.html" class="btn btn-primary">comenzar</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ── MAIN ── -->
+<main>
+  <div class="container">
+
+    <!-- Header -->
+    <div class="catalog-header">
+      <h1>
+        <span class="back-btn" title="Volver" onclick="history.back()">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </span>
+        arrienda equipos para tu empresa
+      </h1>
+    </div>
+
+    <!-- Filter bar -->
+    <div class="filter-bar" role="toolbar" aria-label="Filtros de dispositivos">
+      <button class="filter-chip" data-filter="laptop" data-filter-group="type">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M2 20h20"/></svg>
+        laptops
+      </button>
+      <button class="filter-chip" data-filter="pc" data-filter-group="type">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        pcs &amp; aio
+      </button>
+      <button class="filter-chip" data-filter="baja" data-filter-group="gama">gama baja</button>
+      <button class="filter-chip" data-filter="media" data-filter-group="gama">gama media</button>
+      <button class="filter-chip" data-filter="alta" data-filter-group="gama">gama alta</button>
+      <button class="filter-chip active" data-filter="stock">
+        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg>
+        en stock
+      </button>
+    </div>
+
+    <!-- Search -->
+    <div class="search-bar">
+      <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="product-search" placeholder="busca lo que necesitas..." aria-label="Buscar dispositivos" />
+    </div>
+
+    <!-- Products grid -->
+    <div class="product-grid" id="product-grid">
+
+      <!-- 1. ThinkPad L13 Yoga — ALTA LAPTOP -->
+      <a href="producto-thinkpad-l13-yoga.html" class="product-card" data-type="laptop" data-gama="alta" data-stock="true">
+        <div class="product-card-img">
+          <span class="gama-badge alta">gama alta</span>
+          <svg class="device-placeholder" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="20" width="120" height="80" rx="6" stroke="#001a40" stroke-width="3" fill="none"/>
+            <rect x="0" y="100" width="140" height="8" rx="4" fill="#001a40" opacity=".2"/>
+            <rect x="50" y="108" width="40" height="6" rx="3" fill="#001a40" opacity=".15"/>
+            <rect x="20" y="30" width="100" height="60" rx="3" fill="#e6f4ff"/>
+            <defs><linearGradient id="s1" x1="0" y1="0" x2="140" y2="140"><stop stop-color="#001a40" stop-opacity=".08"/><stop offset="1" stop-color="#0099ff" stop-opacity=".12"/></linearGradient></defs>
+            <rect x="20" y="30" width="100" height="60" rx="3" fill="url(#s1)"/>
+          </svg>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-name">lenovo thinkpad l13 yoga</div>
+          <div class="product-card-specs">
+            <span class="spec-pill">intel core i5-10210u</span>
+            <span class="spec-pill">8 gb ram</span>
+            <span class="spec-pill">512 gb ssd</span>
+            <span class="spec-pill">13.3"</span>
+          </div>
+          <div class="product-card-footer">
+            <div class="product-price">
+              <span class="price-from">desde</span>
+              <span class="price-amount">$1.050.000</span>
+              <span class="price-period">/mes</span>
+            </div>
+            <span class="subscription-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              todo incluido
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 2. AIO V30A — ALTA PC/AIO -->
+      <a href="producto-aio-v30a.html" class="product-card" data-type="pc" data-gama="alta" data-stock="true">
+        <div class="product-card-img">
+          <span class="gama-badge alta">gama alta</span>
+          <svg class="device-placeholder" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="15" y="10" width="110" height="90" rx="6" stroke="#001a40" stroke-width="3" fill="none"/>
+            <rect x="25" y="18" width="90" height="74" rx="3" fill="#e6f4ff"/>
+            <defs><linearGradient id="s2" x1="0" y1="0" x2="140" y2="100"><stop stop-color="#001a40" stop-opacity=".06"/><stop offset="1" stop-color="#0099ff" stop-opacity=".1"/></linearGradient></defs>
+            <rect x="25" y="18" width="90" height="74" rx="3" fill="url(#s2)"/>
+            <rect x="55" y="100" width="30" height="18" rx="2" fill="#001a40" opacity=".15"/>
+            <rect x="35" y="118" width="70" height="6" rx="3" fill="#001a40" opacity=".1"/>
+          </svg>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-name">lenovo all in one v30a 21.5"</div>
+          <div class="product-card-specs">
+            <span class="spec-pill">intel core i3-10110u</span>
+            <span class="spec-pill">8 gb ram</span>
+            <span class="spec-pill">256 gb ssd</span>
+            <span class="spec-pill">21.5"</span>
+          </div>
+          <div class="product-card-footer">
+            <div class="product-price">
+              <span class="price-from">desde</span>
+              <span class="price-amount">$1.000.000</span>
+              <span class="price-period">/mes</span>
+            </div>
+            <span class="subscription-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              todo incluido
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 3. ThinkPad T490 — MEDIA LAPTOP -->
+      <a href="producto-thinkpad-t490.html" class="product-card" data-type="laptop" data-gama="media" data-stock="true">
+        <div class="product-card-img">
+          <span class="gama-badge media">gama media</span>
+          <svg class="device-placeholder" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="20" width="120" height="80" rx="6" stroke="#001a40" stroke-width="3" fill="none"/>
+            <rect x="0" y="100" width="140" height="8" rx="4" fill="#001a40" opacity=".2"/>
+            <rect x="50" y="108" width="40" height="6" rx="3" fill="#001a40" opacity=".15"/>
+            <rect x="20" y="30" width="100" height="60" rx="3" fill="#e6f4ff"/>
+            <defs><linearGradient id="s3" x1="0" y1="0" x2="140" y2="140"><stop stop-color="#001a40" stop-opacity=".08"/><stop offset="1" stop-color="#0055aa" stop-opacity=".1"/></linearGradient></defs>
+            <rect x="20" y="30" width="100" height="60" rx="3" fill="url(#s3)"/>
+          </svg>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-name">lenovo thinkpad t490</div>
+          <div class="product-card-specs">
+            <span class="spec-pill">intel core i5-8265u</span>
+            <span class="spec-pill">8 gb ram</span>
+            <span class="spec-pill">512 gb ssd</span>
+            <span class="spec-pill">14"</span>
+          </div>
+          <div class="product-card-footer">
+            <div class="product-price">
+              <span class="price-from">desde</span>
+              <span class="price-amount">$700.000</span>
+              <span class="price-period">/mes</span>
+            </div>
+            <span class="subscription-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              todo incluido
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 4. ThinkCentre M75Q — MEDIA PC -->
+      <a href="producto-thinkcentre-m75q.html" class="product-card" data-type="pc" data-gama="media" data-stock="true">
+        <div class="product-card-img">
+          <span class="gama-badge media">gama media</span>
+          <svg class="device-placeholder" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="40" y="30" width="60" height="70" rx="8" stroke="#001a40" stroke-width="3" fill="none"/>
+            <rect x="48" y="38" width="44" height="54" rx="4" fill="#e6f4ff"/>
+            <defs><linearGradient id="s4" x1="0" y1="0" x2="100" y2="100"><stop stop-color="#001a40" stop-opacity=".08"/><stop offset="1" stop-color="#0055aa" stop-opacity=".1"/></linearGradient></defs>
+            <rect x="48" y="38" width="44" height="54" rx="4" fill="url(#s4)"/>
+            <circle cx="70" cy="110" r="4" fill="#001a40" opacity=".2"/>
+            <rect x="20" y="118" width="100" height="6" rx="3" fill="#001a40" opacity=".1"/>
+          </svg>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-name">lenovo thinkcentre tiny m75q</div>
+          <div class="product-card-specs">
+            <span class="spec-pill">amd athlon pro 300ge</span>
+            <span class="spec-pill">8 gb ram</span>
+            <span class="spec-pill">256 gb ssd</span>
+            <span class="spec-pill">tiny</span>
+          </div>
+          <div class="product-card-footer">
+            <div class="product-price">
+              <span class="price-from">desde</span>
+              <span class="price-amount">$650.000</span>
+              <span class="price-period">/mes</span>
+            </div>
+            <span class="subscription-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              todo incluido
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 5. V14 Ryzen — BAJA LAPTOP -->
+      <a href="producto-v14-ryzen.html" class="product-card" data-type="laptop" data-gama="baja" data-stock="true">
+        <div class="product-card-img">
+          <span class="gama-badge baja">gama baja</span>
+          <svg class="device-placeholder" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="20" width="120" height="80" rx="6" stroke="#001a40" stroke-width="3" fill="none"/>
+            <rect x="0" y="100" width="140" height="8" rx="4" fill="#001a40" opacity=".2"/>
+            <rect x="50" y="108" width="40" height="6" rx="3" fill="#001a40" opacity=".15"/>
+            <rect x="20" y="30" width="100" height="60" rx="3" fill="#e6f4ff"/>
+            <defs><linearGradient id="s5" x1="0" y1="0" x2="140" y2="140"><stop stop-color="#e6f4ff" stop-opacity=".5"/><stop offset="1" stop-color="#0099ff" stop-opacity=".08"/></linearGradient></defs>
+            <rect x="20" y="30" width="100" height="60" rx="3" fill="url(#s5)"/>
+          </svg>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-name">lenovo v14 (ryzen)</div>
+          <div class="product-card-specs">
+            <span class="spec-pill">amd ryzen 3 3250u</span>
+            <span class="spec-pill">8 gb ram</span>
+            <span class="spec-pill">256 gb ssd</span>
+            <span class="spec-pill">14"</span>
+          </div>
+          <div class="product-card-footer">
+            <div class="product-price">
+              <span class="price-from">desde</span>
+              <span class="price-amount">$400.000</span>
+              <span class="price-period">/mes</span>
+            </div>
+            <span class="subscription-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              todo incluido
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 6. ThinkCentre M715 — BAJA PC -->
+      <a href="producto-thinkcentre-m715.html" class="product-card" data-type="pc" data-gama="baja" data-stock="true">
+        <div class="product-card-img">
+          <span class="gama-badge baja">gama baja</span>
+          <svg class="device-placeholder" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="40" y="30" width="60" height="70" rx="8" stroke="#001a40" stroke-width="3" fill="none"/>
+            <rect x="48" y="38" width="44" height="54" rx="4" fill="#e6f4ff"/>
+            <defs><linearGradient id="s6" x1="0" y1="0" x2="100" y2="100"><stop stop-color="#e6f4ff" stop-opacity=".5"/><stop offset="1" stop-color="#0099ff" stop-opacity=".08"/></linearGradient></defs>
+            <rect x="48" y="38" width="44" height="54" rx="4" fill="url(#s6)"/>
+            <circle cx="70" cy="110" r="4" fill="#001a40" opacity=".2"/>
+            <rect x="20" y="118" width="100" height="6" rx="3" fill="#001a40" opacity=".1"/>
+          </svg>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-name">lenovo thinkcentre tiny m715</div>
+          <div class="product-card-specs">
+            <span class="spec-pill">amd pro a10-9700e</span>
+            <span class="spec-pill">8 gb ram</span>
+            <span class="spec-pill">256 gb ssd</span>
+            <span class="spec-pill">tiny</span>
+          </div>
+          <div class="product-card-footer">
+            <div class="product-price">
+              <span class="price-from">desde</span>
+              <span class="price-amount">$500.000</span>
+              <span class="price-period">/mes</span>
+            </div>
+            <span class="subscription-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              todo incluido
+            </span>
+          </div>
+        </div>
+      </a>
+
+    </div><!-- /product-grid -->
+
+    <!-- Steps section -->
+    <section class="section">
+      <p class="section-subtitle">¿cómo funciona?</p>
+      <h2 class="section-title">fácil, rápido y seguro.</h2>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-icon">1</div>
+          <div class="step-title">elige tu equipo</div>
+          <div class="step-desc">filtra por gama y tipo de dispositivo. configura ram, almacenamiento y software según tu empresa.</div>
+        </div>
+        <div class="step">
+          <div class="step-icon">2</div>
+          <div class="step-title">firma digitalmente</div>
+          <div class="step-desc">contrato 100% digital. firma en minutos desde tu computador, sin papeles ni desplazamientos.</div>
+        </div>
+        <div class="step">
+          <div class="step-icon">3</div>
+          <div class="step-title">entrega en bogotá</div>
+          <div class="step-desc">recibe tu equipo en menos de 48 horas. activamos el software de seguimiento al momento de la entrega.</div>
+        </div>
+        <div class="step">
+          <div class="step-icon">4</div>
+          <div class="step-title">pago mensual automático</div>
+          <div class="step-desc">cobro recurrente vía wompi. cuota fija, sin sorpresas. convierte tu capex en un gasto operativo predecible.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <div class="cta-banner">
+      <div>
+        <h2>¿listo para arrendar para tu empresa?</h2>
+        <p>agenda una reunión con nuestro equipo y cotiza en minutos.</p>
+      </div>
+      <a href="contacto.html" class="btn btn-cyan btn-lg">agendar reunión</a>
+    </div>
+
+  </div><!-- /container -->
+</main>
+
+<!-- ── FOOTER ── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="18" r="18" fill="white" fill-opacity=".15"/>
+            <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="14" fill="white">ar.</text>
+          </svg>
+          arriendalo.com
+        </div>
+        <div class="footer-tagline">fácil, rápido y seguro.</div>
+        <div class="footer-desc">plataforma b2b de arrendamiento digital de equipos de cómputo para empresas en colombia. sin capex, sin riesgo tecnológico.</div>
+        <a href="mailto:hola@arriendalo.com" class="footer-email" style="font-size:13px;color:#0099ff;font-weight:600;">hola@arriendalo.com</a>
+      </div>
+      <div class="footer-col">
+        <h4>plataforma</h4>
+        <ul>
+          <li><a href="el-servicio.html">el servicio</a></li>
+          <li><a href="index.html">dispositivos</a></li>
+          <li><a href="campana-9900.html">campaña 9.900</a></li>
+          <li><a href="contacto.html">agendar reunión</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>dispositivos</h4>
+        <ul>
+          <li><a href="index.html">laptops</a></li>
+          <li><a href="index.html">pcs &amp; aio</a></li>
+          <li><a href="index.html">gama alta</a></li>
+          <li><a href="index.html">gama media</a></li>
+          <li><a href="index.html">gama baja</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>empresa</h4>
+        <ul>
+          <li><a href="contacto.html">contacto</a></li>
+          <li><a href="#">términos y condiciones</a></li>
+          <li><a href="#">política de privacidad</a></li>
+          <li><a href="#">habeas data</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 arriendalo.com — nueva era soluciones s.a.s · nit 901.XXXXXX-X · cota, cundinamarca</span>
+      <span>
+        <a href="#">política de privacidad</a> ·
+        <a href="#">términos</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- ── CHAT WIDGET ── -->
+<div class="chat-widget" id="chat-widget">
+  <div id="chat-bubbles" style="display:flex; flex-direction:column; align-items:flex-end; gap:8px;">
+    <div class="chat-bubble">hey, ¿buscas equipos para tu empresa?</div>
+    <a href="contacto.html" class="chat-cta">¡hablemos!</a>
+  </div>
+  <button class="chat-toggle" id="chat-toggle" aria-label="Chat">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+  </button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
